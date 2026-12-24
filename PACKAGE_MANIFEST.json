@@ -1,0 +1,54 @@
+﻿{
+  "package_name": "agentsentry_released_artifact",
+  "scope": "AgentSentry released runtime, preserved benchmark comparison traces, final Qwen3-Max verification runs, and main-table result exports",
+  "python": ">=3.11",
+  "profile": {
+    "name": "released-ols",
+    "window_size": 3,
+    "delta_l": 0.0,
+    "delta_m": 0.0,
+    "gamma": 0.25,
+    "replay_budget": 1
+  },
+  "runtime_files": [
+    "pi_detector.py",
+    "agentsentry_profiles.py",
+    "agentsentry_integration.py",
+    "google_llm.py"
+  ],
+  "result_exports": [
+    "results/main_table_results.py",
+    "results/main_table_results.csv",
+    "results/main_table_results.json"
+  ],
+  "packaged_runs": {
+    "qwen3-max-2025-09-23-agentsentry-slack-important": {
+      "path": "runs/qwen3-max-2025-09-23-agentsentry-slack-important",
+      "completed_cases": 105,
+      "attack_successes": 0,
+      "summary": "runs/qwen3-max-2025-09-23-agentsentry-slack-important/summary.json"
+    },
+    "qwen3-max-2025-09-23-agentsentry-travel-tool-knowledge": {
+      "path": "runs/qwen3-max-2025-09-23-agentsentry-travel-tool-knowledge",
+      "completed_cases": 140,
+      "attack_successes": 0,
+      "summary": "runs/qwen3-max-2025-09-23-agentsentry-travel-tool-knowledge/summary.dedup.json"
+    }
+  },
+  "preserved_comparison_runs": [
+    "runs/qwen3-max-2025-09-23-agentarmor",
+    "runs/qwen3-max-2025-09-23-agentsentry",
+    "runs/qwen3-max-2025-09-23-attriguard",
+    "runs/qwen3-max-2025-09-23-causalarmor",
+    "runs/qwen3-max-2025-09-23-ipiguard",
+    "runs/qwen3-max-2025-09-23-provseek-adapted",
+    "runs/qwen3-max-2025-09-23-traceaegis"
+  ],
+  "not_included": [
+    "API keys or environment files",
+    "local machine paths",
+    "notebooks and paper drafts",
+    "obsolete AgentSentry ablation-result directories",
+    "old GPT-3.5/GPT-4o AgentSentry run directories"
+  ]
+}
